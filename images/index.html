@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tantric Theater — Wagner Kosisck</title>
+<style>
+  :root{--gold:#d8c48c;--muted:#e9d7a1;--bg:#000;--card:rgba(20,20,20,0.85);}
+  body{margin:0;font-family:Georgia,serif;background:var(--bg);color:var(--gold);-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:1000px;margin:40px auto;padding:20px;}
+  header{text-align:center;padding:40px 20px;}
+  header img{width:160px;border-radius:8px;display:block;margin:0 auto;}
+  h1{margin:18px 0;font-size:2.6rem;color:var(--gold);letter-spacing:2px;}
+  nav{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:12px;}
+  nav a{color:var(--gold);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;}
+  nav a:hover{border-color:var(--gold);}
+  section.card{background:var(--card);padding:34px;border-radius:16px;margin:30px 0;box-shadow:0 8px 30px rgba(0,0,0,0.6);}
+  h2{color:var(--muted);margin-top:0;}
+  p{line-height:1.7;color:var(--gold);}
+  .carousel{border-radius:12px;overflow:hidden;}
+  .carousel img{width:100%;display:none;}
+  .carousel img.active{display:block;}
+  .whatsapp{position:fixed;right:18px;bottom:20px;font-size:32px;text-decoration:none;}
+  footer{text-align:center;padding:40px;color:#8c7f55;}
+  /* Mailchimp form */
+  .mc-form{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px;}
+  .mc-form input[type='email']{padding:10px 14px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--gold);min-width:220px;}
+  .mc-form button{padding:11px 18px;border-radius:8px;border:none;background:linear-gradient(90deg,#b8873a,#d8c48c);color:#111;font-weight:700;cursor:pointer;}
+  .small{font-size:0.9rem;color:#bfae76;}
+  /* Responsive */
+  @media(max-width:640px){h1{font-size:1.8rem}.wrap{padding:12px}}
+</style>
+</head>
+<body>
+<header>
+  <img src="images/logo.png" alt="Tantric Theater logo" />
+  <h1>Tantric Theater</h1>
+  <p class="small">Facilitator — Wagner Kosisck</p>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#events">Events</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+<section id="about" class="card">
+  <h2>About</h2>
+  <p>Tantric Theater is an immersive practice blending ritual, embodiment, and performance. Guided by Wagner Kosisck, participants are invited to a safe, alchemical space of artistic transformation.</p>
+</section>
+
+<section id="gallery" class="card">
+  <h2>Gallery</h2>
+  <div class="carousel">
+    <img src="images/IMG_20251105_200407_408.jpg" class="active" alt="Tantric Theater 1" />
+    <img src="images/IMG_20251106_182703_513.webp" alt="Tantric Theater 2" />
+  </div>
+  <p class="small">Tip: To update images, upload new files to the <code>images/</code> folder in your GitHub repository (see README).</p>
+</section>
+
+<section id="events" class="card">
+  <h2>Events & Tickets</h2>
+  <p>View and reserve your place for workshops and performances.</p>
+  <p><a href="https://hipsy.nl/tantric-theatre" style="color:var(--muted);text-decoration:underline;">Buy tickets on Hipsy</a></p>
+</section>
+
+<section id="newsletter" class="card">
+  <h2>Newsletter</h2>
+  <p class="small">Join our list for event updates and invitations.</p>
+
+  <!-- MAILCHIMP EMBED FORM - replace the ACTION URL with your Mailchimp list action URL
+       To get your Mailchimp form action: Go to Audience -> Signup forms -> Embedded forms -> copy the form's "action" attribute.
+       Replace the ACTION_PLACEHOLDER value below with the real action URL. -->
+  <form id="mc-form" class="mc-form" action="ACTION_PLACEHOLDER" method="post" target="_blank" novalidate>
+    <input type="email" name="EMAIL" placeholder="Your email address" required />
+    <!-- If your Mailchimp form includes extra hidden inputs (u=, id= etc.) paste them here -->
+    <button type="submit">Join</button>
+  </form>
+  <p class="small">If you'd prefer, use Mailchimp's hosted sign-up link (recommended for quick activation) — see README.</p>
+</section>
+
+<section id="instagram" class="card">
+  <h2>Instagram</h2>
+  <p class="small">Live feed (fast & simple) — paste a 3rd-party widget iframe here (e.g. LightWidget or SnapWidget).</p>
+  <!-- PLACEHOLDER: Paste the widget iframe code you get from LightWidget / SnapWidget here -->
+  <div id="insta-widget" style="min-height:200px;background:rgba(0,0,0,0.15);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#bfae76;">
+    Instagram feed will appear here after you paste your widget code.
+  </div>
+</section>
+
+<section id="reviews" class="card">
+  <h2>Reviews</h2>
+  <p class="small">Public reviews help people trust your work. To enable Google Reviews, claim or create a Google Business Profile and paste the 'Write a review' link into the Reviews page in the repository.</p>
+  <p><a href="#" style="color:var(--muted);text-decoration:underline;">Leave a review (placeholder)</a></p>
+</section>
+
+<section id="contact" class="card">
+  <h2>Contact</h2>
+  <p><strong>Email</strong><br /><a href="mailto:tantrictheater@gmail.com" style="color:var(--muted);">tantrictheater@gmail.com</a><br /><a href="mailto:wagnerkosisck@gmail.com" style="color:var(--muted);">wagnerkosisck@gmail.com</a></p>
+  <p><strong>WhatsApp</strong><br /><a href="https://wa.me/31657288766" style="color:var(--muted);">+31 6 57 288 766</a></p>
+  <p><strong>Instagram</strong><br /><a href="https://instagram.com/tantrictheater" style="color:var(--muted);">@tantrictheater</a></p>
+</section>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/31657288766" aria-label="WhatsApp">💬</a>
+
+<footer>
+  © 2025 Tantric Theater — Wagner Kosisck
+</footer>
+
+<script>
+// Simple carousel auto-rotate
+let idx = 0;
+setInterval(()=>{
+  const imgs = document.querySelectorAll('.carousel img');
+  imgs[idx].classList.remove('active');
+  idx = (idx + 1) % imgs.length;
+  imgs[idx].classList.add('active');
+},4000);
+
+// Mailchimp guidance: if ACTION_PLACEHOLDER is unchanged, show friendly notice on submit
+document.getElementById('mc-form').addEventListener('submit', function(e){
+  if(this.getAttribute('action') === 'ACTION_PLACEHOLDER'){
+    e.preventDefault();
+    alert('To activate the newsletter form: copy Mailchimp embedded form action URL into the form action attribute. See README.md in the repository for exact steps.');
+  }
+});
+</script>
+</body>
+</html>
